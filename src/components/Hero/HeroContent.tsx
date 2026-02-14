@@ -17,7 +17,11 @@ const HeroContent: React.FC = () => {
 
             {/* CTA Buttons */}
             <div className="hero-cta flex flex-col sm:flex-row gap-4">
-                <Button variant="primary" className="text-base">
+                <Button
+                    variant="primary"
+                    className="text-base"
+                    onClick={() => window.location.href = '/discover'}
+                >
                     Explore Housing
                 </Button>
                 <Button variant="secondary" className="text-base">

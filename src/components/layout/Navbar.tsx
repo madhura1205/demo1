@@ -38,7 +38,7 @@ const Navbar: React.FC = () => {
                         {navLinks.map((link) => (
                             <a
                                 key={link.label}
-                                href={link.href}
+                                href={link.label === 'Discover' ? '/discover' : link.href}
                                 className="relative text-neutralDark font-medium interactive group"
                             >
                                 {link.label}
